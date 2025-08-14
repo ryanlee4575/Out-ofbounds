@@ -1,0 +1,187 @@
+game_id,gamedate,team_id,team_name,opponent_team_id,opponent_team_name,home
+401736305,2025-08-08,3,Dallas Wings,9,New York Liberty,1
+401736307,2025-08-08,17,Las Vegas Aces,14,Seattle Storm,1
+401736306,2025-08-08,8,Minnesota Lynx,16,Washington Mystics,1
+401736305,2025-08-08,9,New York Liberty,3,Dallas Wings,0
+401736307,2025-08-08,14,Seattle Storm,17,Las Vegas Aces,0
+401736306,2025-08-08,16,Washington Mystics,8,Minnesota Lynx,0
+401736309,2025-08-09,19,Chicago Sky,5,Indiana Fever,0
+401736308,2025-08-09,129689,Golden State Valkyries,6,Los Angeles Sparks,1
+401736309,2025-08-09,5,Indiana Fever,19,Chicago Sky,1
+401736308,2025-08-09,6,Los Angeles Sparks,129689,Golden State Valkyries,0
+401736313,2025-08-10,20,Atlanta Dream,11,Phoenix Mercury,0
+401736314,2025-08-10,18,Connecticut Sun,17,Las Vegas Aces,0
+401736311,2025-08-10,3,Dallas Wings,16,Washington Mystics,1
+401736314,2025-08-10,17,Las Vegas Aces,18,Connecticut Sun,1
+401736312,2025-08-10,6,Los Angeles Sparks,14,Seattle Storm,1
+401736310,2025-08-10,8,Minnesota Lynx,9,New York Liberty,0
+401736310,2025-08-10,9,New York Liberty,8,Minnesota Lynx,1
+401736313,2025-08-10,11,Phoenix Mercury,20,Atlanta Dream,1
+401736312,2025-08-10,14,Seattle Storm,6,Los Angeles Sparks,0
+401736311,2025-08-10,16,Washington Mystics,3,Dallas Wings,0
+401736315,2025-08-11,18,Connecticut Sun,129689,Golden State Valkyries,0
+401736315,2025-08-11,129689,Golden State Valkyries,18,Connecticut Sun,1
+401736316,2025-08-12,3,Dallas Wings,5,Indiana Fever,0
+401736316,2025-08-12,5,Indiana Fever,3,Dallas Wings,1
+401736317,2025-08-12,6,Los Angeles Sparks,9,New York Liberty,1
+401736317,2025-08-12,9,New York Liberty,6,Los Angeles Sparks,0
+401736321,2025-08-13,20,Atlanta Dream,14,Seattle Storm,0
+401736318,2025-08-13,19,Chicago Sky,18,Connecticut Sun,0
+401736318,2025-08-13,18,Connecticut Sun,19,Chicago Sky,1
+401736319,2025-08-13,129689,Golden State Valkyries,16,Washington Mystics,0
+401736320,2025-08-13,17,Las Vegas Aces,9,New York Liberty,1
+401736320,2025-08-13,9,New York Liberty,17,Las Vegas Aces,0
+401736321,2025-08-13,14,Seattle Storm,20,Atlanta Dream,1
+401736319,2025-08-13,16,Washington Mystics,129689,Golden State Valkyries,1
+401736325,2025-08-15,20,Atlanta Dream,14,Seattle Storm,1
+401736323,2025-08-15,19,Chicago Sky,129689,Golden State Valkyries,1
+401736324,2025-08-15,3,Dallas Wings,6,Los Angeles Sparks,1
+401736323,2025-08-15,129689,Golden State Valkyries,19,Chicago Sky,0
+401736322,2025-08-15,5,Indiana Fever,16,Washington Mystics,1
+401736326,2025-08-15,17,Las Vegas Aces,11,Phoenix Mercury,0
+401736324,2025-08-15,6,Los Angeles Sparks,3,Dallas Wings,0
+401736326,2025-08-15,11,Phoenix Mercury,17,Las Vegas Aces,1
+401736325,2025-08-15,14,Seattle Storm,20,Atlanta Dream,0
+401736322,2025-08-15,16,Washington Mystics,5,Indiana Fever,0
+401736327,2025-08-16,8,Minnesota Lynx,9,New York Liberty,1
+401736327,2025-08-16,9,New York Liberty,8,Minnesota Lynx,0
+401736332,2025-08-17,20,Atlanta Dream,129689,Golden State Valkyries,0
+401736329,2025-08-17,18,Connecticut Sun,5,Indiana Fever,1
+401736330,2025-08-17,3,Dallas Wings,17,Las Vegas Aces,0
+401736332,2025-08-17,129689,Golden State Valkyries,20,Atlanta Dream,1
+401736329,2025-08-17,5,Indiana Fever,18,Connecticut Sun,0
+401736330,2025-08-17,17,Las Vegas Aces,3,Dallas Wings,1
+401736328,2025-08-17,6,Los Angeles Sparks,16,Washington Mystics,0
+401736331,2025-08-17,11,Phoenix Mercury,14,Seattle Storm,0
+401736331,2025-08-17,14,Seattle Storm,11,Phoenix Mercury,1
+401736328,2025-08-17,16,Washington Mystics,6,Los Angeles Sparks,1
+401736336,2025-08-19,20,Atlanta Dream,17,Las Vegas Aces,0
+401736335,2025-08-19,19,Chicago Sky,14,Seattle Storm,1
+401736334,2025-08-19,18,Connecticut Sun,16,Washington Mystics,0
+401736337,2025-08-19,129689,Golden State Valkyries,11,Phoenix Mercury,1
+401736336,2025-08-19,17,Las Vegas Aces,20,Atlanta Dream,1
+401736333,2025-08-19,8,Minnesota Lynx,9,New York Liberty,0
+401736333,2025-08-19,9,New York Liberty,8,Minnesota Lynx,1
+401736337,2025-08-19,11,Phoenix Mercury,129689,Golden State Valkyries,0
+401736335,2025-08-19,14,Seattle Storm,19,Chicago Sky,0
+401736334,2025-08-19,16,Washington Mystics,18,Connecticut Sun,1
+401736338,2025-08-20,3,Dallas Wings,6,Los Angeles Sparks,0
+401736338,2025-08-20,6,Los Angeles Sparks,3,Dallas Wings,1
+401736341,2025-08-21,20,Atlanta Dream,8,Minnesota Lynx,1
+401736340,2025-08-21,19,Chicago Sky,9,New York Liberty,0
+401736339,2025-08-21,18,Connecticut Sun,16,Washington Mystics,1
+401736342,2025-08-21,17,Las Vegas Aces,11,Phoenix Mercury,1
+401736341,2025-08-21,8,Minnesota Lynx,20,Atlanta Dream,0
+401736340,2025-08-21,9,New York Liberty,19,Chicago Sky,1
+401736342,2025-08-21,11,Phoenix Mercury,17,Las Vegas Aces,0
+401736339,2025-08-21,16,Washington Mystics,18,Connecticut Sun,0
+401736344,2025-08-22,3,Dallas Wings,14,Seattle Storm,1
+401736345,2025-08-22,129689,Golden State Valkyries,11,Phoenix Mercury,0
+401736343,2025-08-22,5,Indiana Fever,8,Minnesota Lynx,1
+401736343,2025-08-22,8,Minnesota Lynx,5,Indiana Fever,0
+401736345,2025-08-22,11,Phoenix Mercury,129689,Golden State Valkyries,1
+401736344,2025-08-22,14,Seattle Storm,3,Dallas Wings,0
+401736346,2025-08-23,20,Atlanta Dream,9,New York Liberty,1
+401736348,2025-08-23,19,Chicago Sky,18,Connecticut Sun,1
+401736348,2025-08-23,18,Connecticut Sun,19,Chicago Sky,0
+401736347,2025-08-23,17,Las Vegas Aces,16,Washington Mystics,0
+401736346,2025-08-23,9,New York Liberty,20,Atlanta Dream,0
+401736347,2025-08-23,16,Washington Mystics,17,Las Vegas Aces,1
+401736350,2025-08-24,3,Dallas Wings,129689,Golden State Valkyries,1
+401736350,2025-08-24,129689,Golden State Valkyries,3,Dallas Wings,0
+401736351,2025-08-24,5,Indiana Fever,8,Minnesota Lynx,0
+401736351,2025-08-24,8,Minnesota Lynx,5,Indiana Fever,1
+401736349,2025-08-24,14,Seattle Storm,16,Washington Mystics,0
+401736349,2025-08-24,16,Washington Mystics,14,Seattle Storm,1
+401736353,2025-08-25,19,Chicago Sky,17,Las Vegas Aces,1
+401736352,2025-08-25,18,Connecticut Sun,9,New York Liberty,0
+401736353,2025-08-25,17,Las Vegas Aces,19,Chicago Sky,0
+401736352,2025-08-25,9,New York Liberty,18,Connecticut Sun,1
+401736354,2025-08-26,5,Indiana Fever,14,Seattle Storm,1
+401736355,2025-08-26,6,Los Angeles Sparks,11,Phoenix Mercury,1
+401736355,2025-08-26,11,Phoenix Mercury,6,Los Angeles Sparks,0
+401736354,2025-08-26,14,Seattle Storm,5,Indiana Fever,0
+401736356,2025-08-27,20,Atlanta Dream,17,Las Vegas Aces,1
+401736357,2025-08-27,18,Connecticut Sun,3,Dallas Wings,0
+401736357,2025-08-27,3,Dallas Wings,18,Connecticut Sun,1
+401736356,2025-08-27,17,Las Vegas Aces,20,Atlanta Dream,0
+401736360,2025-08-28,19,Chicago Sky,11,Phoenix Mercury,0
+401736359,2025-08-28,8,Minnesota Lynx,14,Seattle Storm,1
+401736358,2025-08-28,9,New York Liberty,16,Washington Mystics,1
+401736360,2025-08-28,11,Phoenix Mercury,19,Chicago Sky,1
+401736359,2025-08-28,14,Seattle Storm,8,Minnesota Lynx,0
+401736358,2025-08-28,16,Washington Mystics,9,New York Liberty,0
+401736361,2025-08-29,20,Atlanta Dream,3,Dallas Wings,1
+401736361,2025-08-29,3,Dallas Wings,20,Atlanta Dream,0
+401736362,2025-08-29,5,Indiana Fever,6,Los Angeles Sparks,0
+401736362,2025-08-29,6,Los Angeles Sparks,5,Indiana Fever,1
+401736365,2025-08-30,19,Chicago Sky,14,Seattle Storm,0
+401736363,2025-08-30,18,Connecticut Sun,8,Minnesota Lynx,1
+401736364,2025-08-30,129689,Golden State Valkyries,16,Washington Mystics,1
+401736363,2025-08-30,8,Minnesota Lynx,18,Connecticut Sun,0
+401736366,2025-08-30,9,New York Liberty,11,Phoenix Mercury,0
+401736366,2025-08-30,11,Phoenix Mercury,9,New York Liberty,1
+401736365,2025-08-30,14,Seattle Storm,19,Chicago Sky,1
+401736364,2025-08-30,16,Washington Mystics,129689,Golden State Valkyries,0
+401736368,2025-08-31,129689,Golden State Valkyries,5,Indiana Fever,1
+401736368,2025-08-31,5,Indiana Fever,129689,Golden State Valkyries,0
+401736367,2025-08-31,6,Los Angeles Sparks,16,Washington Mystics,1
+401736367,2025-08-31,16,Washington Mystics,6,Los Angeles Sparks,0
+401736369,2025-09-01,20,Atlanta Dream,18,Connecticut Sun,0
+401736369,2025-09-01,18,Connecticut Sun,20,Atlanta Dream,1
+401736370,2025-09-01,3,Dallas Wings,8,Minnesota Lynx,0
+401736371,2025-09-01,6,Los Angeles Sparks,14,Seattle Storm,0
+401736370,2025-09-01,8,Minnesota Lynx,3,Dallas Wings,1
+401736371,2025-09-01,14,Seattle Storm,6,Los Angeles Sparks,1
+401736372,2025-09-02,129689,Golden State Valkyries,9,New York Liberty,1
+401736373,2025-09-02,5,Indiana Fever,11,Phoenix Mercury,0
+401736372,2025-09-02,9,New York Liberty,129689,Golden State Valkyries,0
+401736373,2025-09-02,11,Phoenix Mercury,5,Indiana Fever,1
+401736374,2025-09-03,20,Atlanta Dream,6,Los Angeles Sparks,1
+401736375,2025-09-03,19,Chicago Sky,18,Connecticut Sun,1
+401736375,2025-09-03,18,Connecticut Sun,19,Chicago Sky,0
+401736374,2025-09-03,6,Los Angeles Sparks,20,Atlanta Dream,0
+401736377,2025-09-04,3,Dallas Wings,129689,Golden State Valkyries,0
+401736377,2025-09-04,129689,Golden State Valkyries,3,Dallas Wings,1
+401736378,2025-09-04,17,Las Vegas Aces,8,Minnesota Lynx,1
+401736378,2025-09-04,8,Minnesota Lynx,17,Las Vegas Aces,0
+401736376,2025-09-04,11,Phoenix Mercury,16,Washington Mystics,0
+401736376,2025-09-04,16,Washington Mystics,11,Phoenix Mercury,1
+401736379,2025-09-05,20,Atlanta Dream,6,Los Angeles Sparks,1
+401736380,2025-09-05,19,Chicago Sky,5,Indiana Fever,0
+401736380,2025-09-05,5,Indiana Fever,19,Chicago Sky,1
+401736379,2025-09-05,6,Los Angeles Sparks,20,Atlanta Dream,0
+401736381,2025-09-05,9,New York Liberty,14,Seattle Storm,0
+401736381,2025-09-05,14,Seattle Storm,9,New York Liberty,1
+401736382,2025-09-06,18,Connecticut Sun,11,Phoenix Mercury,1
+401736383,2025-09-06,129689,Golden State Valkyries,8,Minnesota Lynx,1
+401736383,2025-09-06,8,Minnesota Lynx,129689,Golden State Valkyries,0
+401736382,2025-09-06,11,Phoenix Mercury,18,Connecticut Sun,0
+401736386,2025-09-07,19,Chicago Sky,17,Las Vegas Aces,0
+401736385,2025-09-07,3,Dallas Wings,6,Los Angeles Sparks,0
+401736384,2025-09-07,5,Indiana Fever,16,Washington Mystics,0
+401736386,2025-09-07,17,Las Vegas Aces,19,Chicago Sky,1
+401736385,2025-09-07,6,Los Angeles Sparks,3,Dallas Wings,1
+401736384,2025-09-07,16,Washington Mystics,5,Indiana Fever,1
+401736387,2025-09-08,20,Atlanta Dream,18,Connecticut Sun,1
+401736387,2025-09-08,18,Connecticut Sun,20,Atlanta Dream,0
+401736390,2025-09-09,19,Chicago Sky,17,Las Vegas Aces,0
+401736392,2025-09-09,129689,Golden State Valkyries,14,Seattle Storm,0
+401736389,2025-09-09,5,Indiana Fever,8,Minnesota Lynx,1
+401736390,2025-09-09,17,Las Vegas Aces,19,Chicago Sky,1
+401736391,2025-09-09,6,Los Angeles Sparks,11,Phoenix Mercury,0
+401736389,2025-09-09,8,Minnesota Lynx,5,Indiana Fever,0
+401736388,2025-09-09,9,New York Liberty,16,Washington Mystics,1
+401736391,2025-09-09,11,Phoenix Mercury,6,Los Angeles Sparks,1
+401736392,2025-09-09,14,Seattle Storm,129689,Golden State Valkyries,1
+401736388,2025-09-09,16,Washington Mystics,9,New York Liberty,0
+401736393,2025-09-10,20,Atlanta Dream,18,Connecticut Sun,0
+401736393,2025-09-10,18,Connecticut Sun,20,Atlanta Dream,1
+401736394,2025-09-11,19,Chicago Sky,9,New York Liberty,1
+401736395,2025-09-11,3,Dallas Wings,11,Phoenix Mercury,1
+401736396,2025-09-11,129689,Golden State Valkyries,8,Minnesota Lynx,0
+401736397,2025-09-11,17,Las Vegas Aces,6,Los Angeles Sparks,0
+401736397,2025-09-11,6,Los Angeles Sparks,17,Las Vegas Aces,1
+401736396,2025-09-11,8,Minnesota Lynx,129689,Golden State Valkyries,1
+401736394,2025-09-11,9,New York Liberty,19,Chicago Sky,0
+401736395,2025-09-11,11,Phoenix Mercury,3,Dallas Wings,0

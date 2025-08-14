@@ -1,0 +1,770 @@
+2025-08-08 23:17:13,075 INFO GUI starting up...
+2025-08-08 23:17:14,418 INFO GUI starting up...
+2025-08-08 23:19:22,841 INFO GUI starting up...
+2025-08-08 23:19:22,944 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-08 23:19:22,950 INFO refresh_players subset size=146
+2025-08-08 23:19:22,956 DEBUG size root: 1x1
+2025-08-08 23:19:22,956 DEBUG size root: 1x1
+2025-08-08 23:19:22,956 DEBUG size root: 1x1
+2025-08-08 23:19:22,956 DEBUG size root: 1x1
+2025-08-08 23:19:22,956 DEBUG size root: 1x1
+2025-08-08 23:19:22,994 DEBUG size root: 720x713
+2025-08-08 23:19:22,995 DEBUG size root: 720x713
+2025-08-08 23:19:22,996 DEBUG size paned: 720x589
+2025-08-08 23:19:22,996 DEBUG size root: 720x713
+2025-08-08 23:19:23,000 DEBUG size root: 720x713
+2025-08-08 23:19:23,004 DEBUG size root: 720x713
+2025-08-08 23:19:23,004 DEBUG size pane_players: 718x180
+2025-08-08 23:19:23,005 DEBUG size root: 720x713
+2025-08-08 23:19:23,005 DEBUG size pane_out: 718x404
+2025-08-08 23:19:23,005 DEBUG size root: 720x713
+2025-08-08 23:19:23,006 DEBUG size root: 720x713
+2025-08-08 23:19:23,007 DEBUG size listbox: 685x164
+2025-08-08 23:19:23,007 DEBUG size root: 720x713
+2025-08-08 23:19:23,007 DEBUG size root: 720x713
+2025-08-08 23:19:23,009 DEBUG size out_text: 685x388
+2025-08-08 23:19:23,009 DEBUG size root: 720x713
+2025-08-08 23:19:23,011 DEBUG size root: 720x713
+2025-08-08 23:19:23,012 DEBUG size root: 720x713
+2025-08-08 23:19:23,014 DEBUG size root: 720x713
+2025-08-08 23:19:23,019 INFO Sash initialized: total=589
+2025-08-08 23:19:23,020 DEBUG size pane_players: 718x293
+2025-08-08 23:19:23,020 DEBUG size root: 720x713
+2025-08-08 23:19:23,020 DEBUG size pane_out: 718x291
+2025-08-08 23:19:23,020 DEBUG size root: 720x713
+2025-08-08 23:19:23,022 DEBUG size root: 720x713
+2025-08-08 23:19:23,023 DEBUG size listbox: 685x277
+2025-08-08 23:19:23,023 DEBUG size root: 720x713
+2025-08-08 23:19:23,028 DEBUG size root: 720x713
+2025-08-08 23:19:23,029 DEBUG size out_text: 685x275
+2025-08-08 23:19:23,030 DEBUG size root: 720x713
+2025-08-08 23:19:24,904 DEBUG size root: 720x713
+2025-08-08 23:19:24,907 DEBUG size root: 720x713
+2025-08-08 23:19:24,913 DEBUG size root: 720x713
+2025-08-08 23:19:24,920 DEBUG size root: 720x713
+2025-08-08 23:19:24,935 DEBUG size root: 720x713
+2025-08-08 23:19:24,937 DEBUG size root: 720x713
+2025-08-08 23:19:24,942 DEBUG size root: 720x713
+2025-08-08 23:19:24,949 DEBUG size root: 720x713
+2025-08-08 23:19:24,957 DEBUG size root: 720x713
+2025-08-08 23:19:24,964 DEBUG size root: 720x713
+2025-08-08 23:19:24,971 DEBUG size root: 720x713
+2025-08-08 23:19:24,978 DEBUG size root: 720x713
+2025-08-08 23:19:24,986 DEBUG size root: 720x713
+2025-08-08 23:19:24,993 DEBUG size root: 720x713
+2025-08-08 23:19:25,000 DEBUG size root: 720x713
+2025-08-08 23:19:25,008 DEBUG size root: 720x713
+2025-08-08 23:19:25,015 DEBUG size root: 720x713
+2025-08-08 23:19:25,022 DEBUG size root: 720x713
+2025-08-08 23:19:25,030 DEBUG size root: 720x713
+2025-08-08 23:19:25,037 DEBUG size root: 720x713
+2025-08-08 23:19:25,044 DEBUG size root: 720x713
+2025-08-08 23:19:25,051 DEBUG size root: 720x713
+2025-08-08 23:19:25,058 DEBUG size root: 720x713
+2025-08-08 23:19:25,065 DEBUG size root: 720x713
+2025-08-08 23:19:25,073 DEBUG size root: 720x713
+2025-08-08 23:19:25,080 DEBUG size root: 720x713
+2025-08-08 23:19:25,087 DEBUG size root: 720x713
+2025-08-08 23:19:25,094 DEBUG size root: 720x713
+2025-08-08 23:19:25,101 DEBUG size root: 720x713
+2025-08-08 23:19:25,108 DEBUG size root: 720x713
+2025-08-08 23:19:25,115 DEBUG size root: 720x713
+2025-08-08 23:19:25,123 DEBUG size root: 720x713
+2025-08-08 23:19:25,129 DEBUG size root: 720x713
+2025-08-08 23:19:25,137 DEBUG size root: 720x713
+2025-08-08 23:19:25,144 DEBUG size root: 720x713
+2025-08-08 23:19:25,151 DEBUG size root: 720x713
+2025-08-08 23:19:25,158 DEBUG size root: 720x713
+2025-08-08 23:19:25,165 DEBUG size root: 720x713
+2025-08-08 23:19:25,172 DEBUG size root: 720x713
+2025-08-08 23:19:25,181 DEBUG size root: 720x713
+2025-08-08 23:19:25,187 DEBUG size root: 720x713
+2025-08-08 23:19:25,202 DEBUG size root: 720x713
+2025-08-08 23:19:25,210 DEBUG size root: 720x713
+2025-08-08 23:19:29,548 INFO refresh_players; match=2025-08-08 – New York Liberty vs Dallas Wings (A) teamfilter=Home team query=
+2025-08-08 23:19:29,555 INFO refresh_players subset size=146
+2025-08-08 23:19:32,011 INFO refresh_players; match=2025-08-08 – New York Liberty vs Dallas Wings (A) teamfilter=Both query=
+2025-08-08 23:19:32,015 INFO refresh_players subset size=12
+2025-08-08 23:19:34,190 DEBUG size root: 720x713
+2025-08-08 23:19:34,192 DEBUG size root: 720x713
+2025-08-08 23:19:34,199 DEBUG size root: 720x713
+2025-08-08 23:19:34,205 DEBUG size root: 720x713
+2025-08-08 23:19:34,212 DEBUG size root: 720x713
+2025-08-08 23:19:34,219 DEBUG size root: 720x713
+2025-08-08 23:19:34,226 DEBUG size root: 720x713
+2025-08-08 23:19:34,233 DEBUG size root: 720x713
+2025-08-08 23:19:34,240 DEBUG size root: 720x713
+2025-08-08 23:19:34,248 DEBUG size root: 720x713
+2025-08-08 23:19:34,255 DEBUG size root: 720x713
+2025-08-08 23:19:34,262 DEBUG size root: 720x713
+2025-08-08 23:19:34,269 DEBUG size root: 720x713
+2025-08-08 23:19:34,276 DEBUG size root: 720x713
+2025-08-08 23:19:34,283 DEBUG size root: 720x713
+2025-08-08 23:19:35,232 INFO predict for athlete_id=2998928 game_id=401736305
+2025-08-08 23:19:35,276 DEBUG size root: 720x713
+2025-08-08 23:20:13,294 DEBUG size root: 720x713
+2025-08-08 23:21:26,953 DEBUG size root: 720x713
+2025-08-08 23:28:48,754 INFO GUI starting up...
+2025-08-08 23:28:48,862 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-08 23:28:48,867 INFO refresh_players subset size=146
+2025-08-08 23:28:48,871 DEBUG size root: 1x1
+2025-08-08 23:28:48,872 DEBUG size root: 1x1
+2025-08-08 23:28:48,872 DEBUG size root: 1x1
+2025-08-08 23:28:48,872 DEBUG size root: 1x1
+2025-08-08 23:28:48,872 DEBUG size root: 1x1
+2025-08-08 23:28:48,901 DEBUG size root: 720x713
+2025-08-08 23:28:48,902 DEBUG size root: 720x713
+2025-08-08 23:28:48,904 DEBUG size paned: 720x589
+2025-08-08 23:28:48,904 DEBUG size root: 720x713
+2025-08-08 23:28:48,908 DEBUG size root: 720x713
+2025-08-08 23:28:48,910 DEBUG size root: 720x713
+2025-08-08 23:28:48,911 DEBUG size pane_players: 718x180
+2025-08-08 23:28:48,911 DEBUG size root: 720x713
+2025-08-08 23:28:48,911 DEBUG size pane_out: 718x404
+2025-08-08 23:28:48,911 DEBUG size root: 720x713
+2025-08-08 23:28:48,912 DEBUG size root: 720x713
+2025-08-08 23:28:48,913 DEBUG size listbox: 685x164
+2025-08-08 23:28:48,913 DEBUG size root: 720x713
+2025-08-08 23:28:48,914 DEBUG size root: 720x713
+2025-08-08 23:28:48,917 DEBUG size out_text: 685x388
+2025-08-08 23:28:48,917 DEBUG size root: 720x713
+2025-08-08 23:28:48,918 DEBUG size root: 720x713
+2025-08-08 23:28:48,919 DEBUG size root: 720x713
+2025-08-08 23:28:48,920 DEBUG size root: 720x713
+2025-08-08 23:28:48,926 INFO Sash initialized: total=589
+2025-08-08 23:28:48,927 DEBUG size pane_players: 718x293
+2025-08-08 23:28:48,927 DEBUG size root: 720x713
+2025-08-08 23:28:48,928 DEBUG size pane_out: 718x291
+2025-08-08 23:28:48,928 DEBUG size root: 720x713
+2025-08-08 23:28:48,931 DEBUG size root: 720x713
+2025-08-08 23:28:48,932 DEBUG size listbox: 685x277
+2025-08-08 23:28:48,932 DEBUG size root: 720x713
+2025-08-08 23:28:48,932 DEBUG size root: 720x713
+2025-08-08 23:28:48,933 DEBUG size out_text: 685x275
+2025-08-08 23:28:48,933 DEBUG size root: 720x713
+2025-08-08 23:28:52,386 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Home team query=
+2025-08-08 23:28:52,391 INFO refresh_players subset size=146
+2025-08-08 23:28:53,837 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Both query=
+2025-08-08 23:28:53,841 INFO refresh_players subset size=10
+2025-08-08 23:28:55,436 INFO predict for athlete_id=2491214 game_id=401736307
+2025-08-08 23:28:55,491 DEBUG size root: 720x713
+2025-08-08 23:40:45,786 INFO GUI starting up...
+2025-08-08 23:40:45,844 WARNING Could not backfill team names from future_matches: Reindexing only valid with uniquely valued Index objects
+2025-08-08 23:40:45,898 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-08 23:40:45,898 INFO allowed team names: ['wings']
+2025-08-08 23:40:45,901 INFO refresh_players subset size=146
+2025-08-08 23:40:45,906 DEBUG size root: 1x1
+2025-08-08 23:40:45,907 DEBUG size root: 1x1
+2025-08-08 23:40:45,907 DEBUG size root: 1x1
+2025-08-08 23:40:45,907 DEBUG size root: 1x1
+2025-08-08 23:40:45,907 DEBUG size root: 1x1
+2025-08-08 23:40:45,938 DEBUG size root: 720x713
+2025-08-08 23:40:45,939 DEBUG size root: 720x713
+2025-08-08 23:40:45,941 DEBUG size paned: 720x589
+2025-08-08 23:40:45,941 DEBUG size root: 720x713
+2025-08-08 23:40:45,942 DEBUG size root: 720x713
+2025-08-08 23:40:45,945 DEBUG size root: 720x713
+2025-08-08 23:40:45,946 DEBUG size pane_players: 718x180
+2025-08-08 23:40:45,946 DEBUG size root: 720x713
+2025-08-08 23:40:45,946 DEBUG size pane_out: 718x404
+2025-08-08 23:40:45,946 DEBUG size root: 720x713
+2025-08-08 23:40:45,947 DEBUG size root: 720x713
+2025-08-08 23:40:45,948 DEBUG size listbox: 685x164
+2025-08-08 23:40:45,948 DEBUG size root: 720x713
+2025-08-08 23:40:45,948 DEBUG size root: 720x713
+2025-08-08 23:40:45,949 DEBUG size out_text: 685x388
+2025-08-08 23:40:45,949 DEBUG size root: 720x713
+2025-08-08 23:40:45,951 DEBUG size root: 720x713
+2025-08-08 23:40:45,951 DEBUG size root: 720x713
+2025-08-08 23:40:45,953 DEBUG size root: 720x713
+2025-08-08 23:40:45,958 INFO Sash initialized: total=589
+2025-08-08 23:40:45,960 DEBUG size pane_players: 718x293
+2025-08-08 23:40:45,960 DEBUG size root: 720x713
+2025-08-08 23:40:45,960 DEBUG size pane_out: 718x291
+2025-08-08 23:40:45,960 DEBUG size root: 720x713
+2025-08-08 23:40:45,962 DEBUG size root: 720x713
+2025-08-08 23:40:45,962 DEBUG size listbox: 685x277
+2025-08-08 23:40:45,962 DEBUG size root: 720x713
+2025-08-08 23:40:45,963 DEBUG size root: 720x713
+2025-08-08 23:40:45,963 DEBUG size out_text: 685x275
+2025-08-08 23:40:45,963 DEBUG size root: 720x713
+2025-08-08 23:40:48,849 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Home team query=
+2025-08-08 23:40:48,853 INFO allowed team names: ['aces']
+2025-08-08 23:40:48,857 INFO refresh_players subset size=146
+2025-08-08 23:40:50,413 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Both query=
+2025-08-08 23:40:50,417 INFO allowed team names: ['storm', 'aces']
+2025-08-08 23:40:50,418 INFO refresh_players subset size=10
+2025-08-08 23:40:52,129 DEBUG size root: 720x713
+2025-08-08 23:40:52,134 DEBUG size root: 720x713
+2025-08-08 23:40:52,141 DEBUG size root: 720x713
+2025-08-08 23:40:52,149 DEBUG size root: 720x713
+2025-08-08 23:40:52,164 DEBUG size root: 720x713
+2025-08-08 23:40:52,166 DEBUG size root: 720x713
+2025-08-08 23:40:52,170 DEBUG size root: 720x713
+2025-08-08 23:40:52,178 DEBUG size root: 720x713
+2025-08-08 23:40:52,184 DEBUG size root: 720x713
+2025-08-08 23:40:52,192 DEBUG size root: 720x713
+2025-08-08 23:40:52,199 DEBUG size root: 720x713
+2025-08-08 23:40:52,207 DEBUG size root: 720x713
+2025-08-08 23:40:52,214 DEBUG size root: 720x713
+2025-08-08 23:40:52,228 DEBUG size root: 720x713
+2025-08-08 23:40:52,235 DEBUG size root: 720x713
+2025-08-08 23:40:52,242 DEBUG size root: 720x713
+2025-08-08 23:40:52,249 DEBUG size root: 720x713
+2025-08-08 23:40:52,259 DEBUG size root: 720x713
+2025-08-08 23:40:52,264 DEBUG size root: 720x713
+2025-08-08 23:40:52,271 DEBUG size root: 720x713
+2025-08-08 23:40:52,278 DEBUG size root: 720x713
+2025-08-08 23:40:52,285 DEBUG size root: 720x713
+2025-08-08 23:40:52,293 DEBUG size root: 720x713
+2025-08-08 23:40:52,301 DEBUG size root: 720x713
+2025-08-08 23:40:52,315 DEBUG size root: 720x713
+2025-08-08 23:40:52,322 DEBUG size root: 720x713
+2025-08-08 23:40:52,337 DEBUG size root: 720x713
+2025-08-08 23:40:53,279 INFO predict for athlete_id=5220150 game_id=401736307
+2025-08-08 23:40:53,324 DEBUG size root: 720x713
+2025-08-09 00:07:36,230 INFO GUI starting up...
+2025-08-09 00:07:36,758 WARNING Could not backfill team names from future_matches: Reindexing only valid with uniquely valued Index objects
+2025-08-09 00:07:37,136 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-09 00:07:37,136 INFO allowed team_ids: ['3']
+2025-08-09 00:07:37,139 INFO refresh_players subset size=13
+2025-08-09 00:07:37,143 DEBUG size root: 1x1
+2025-08-09 00:07:37,144 DEBUG size root: 1x1
+2025-08-09 00:07:37,144 DEBUG size root: 1x1
+2025-08-09 00:07:37,145 DEBUG size root: 1x1
+2025-08-09 00:07:37,145 DEBUG size root: 1x1
+2025-08-09 00:07:37,190 DEBUG size root: 720x713
+2025-08-09 00:07:37,194 DEBUG size root: 720x713
+2025-08-09 00:07:37,199 DEBUG size paned: 720x589
+2025-08-09 00:07:37,199 DEBUG size root: 720x713
+2025-08-09 00:07:37,205 DEBUG size root: 720x713
+2025-08-09 00:07:37,208 DEBUG size root: 720x713
+2025-08-09 00:07:37,211 DEBUG size pane_players: 718x180
+2025-08-09 00:07:37,211 DEBUG size root: 720x713
+2025-08-09 00:07:37,213 DEBUG size pane_out: 718x404
+2025-08-09 00:07:37,213 DEBUG size root: 720x713
+2025-08-09 00:07:37,215 DEBUG size root: 720x713
+2025-08-09 00:07:37,218 DEBUG size listbox: 685x164
+2025-08-09 00:07:37,218 DEBUG size root: 720x713
+2025-08-09 00:07:37,220 DEBUG size root: 720x713
+2025-08-09 00:07:37,221 DEBUG size out_text: 685x388
+2025-08-09 00:07:37,221 DEBUG size root: 720x713
+2025-08-09 00:07:37,229 DEBUG size root: 720x713
+2025-08-09 00:07:37,232 DEBUG size root: 720x713
+2025-08-09 00:07:37,235 DEBUG size root: 720x713
+2025-08-09 00:07:37,250 INFO Sash initialized: total=589
+2025-08-09 00:07:37,253 DEBUG size pane_players: 718x293
+2025-08-09 00:07:37,253 DEBUG size root: 720x713
+2025-08-09 00:07:37,263 DEBUG size pane_out: 718x291
+2025-08-09 00:07:37,263 DEBUG size root: 720x713
+2025-08-09 00:07:37,281 DEBUG size root: 720x713
+2025-08-09 00:07:37,282 DEBUG size listbox: 685x277
+2025-08-09 00:07:37,282 DEBUG size root: 720x713
+2025-08-09 00:07:37,283 DEBUG size root: 720x713
+2025-08-09 00:07:37,285 DEBUG size out_text: 685x275
+2025-08-09 00:07:37,285 DEBUG size root: 720x713
+2025-08-09 00:07:38,761 DEBUG size root: 720x713
+2025-08-09 00:07:44,404 DEBUG size root: 720x713
+2025-08-09 00:07:44,414 DEBUG size root: 720x713
+2025-08-09 00:07:44,429 DEBUG size root: 720x713
+2025-08-09 00:07:44,437 DEBUG size root: 720x713
+2025-08-09 00:07:44,445 DEBUG size root: 720x713
+2025-08-09 00:07:44,451 DEBUG size root: 720x713
+2025-08-09 00:07:44,456 DEBUG size root: 720x713
+2025-08-09 00:07:44,465 DEBUG size root: 720x713
+2025-08-09 00:07:44,471 DEBUG size root: 720x713
+2025-08-09 00:07:44,477 DEBUG size root: 720x713
+2025-08-09 00:07:45,727 INFO predict for athlete_id=4433807 game_id=401736305
+2025-08-09 00:07:45,810 DEBUG size root: 720x713
+2025-08-09 00:08:43,644 DEBUG size root: 720x713
+2025-08-09 00:08:44,731 INFO predict for athlete_id=4433807 game_id=401736305
+2025-08-09 00:09:05,233 DEBUG size root: 720x713
+2025-08-09 00:19:25,946 INFO GUI starting up...
+2025-08-09 00:19:25,986 WARNING Could not backfill team names from future_matches: Reindexing only valid with uniquely valued Index objects
+2025-08-09 00:19:59,412 INFO GUI starting up...
+2025-08-09 00:19:59,454 WARNING Could not backfill team names from future_matches: Reindexing only valid with uniquely valued Index objects
+2025-08-09 00:19:59,513 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-09 00:19:59,513 INFO allowed team_ids: ['3']
+2025-08-09 00:19:59,514 INFO refresh_players subset size=13
+2025-08-09 00:19:59,567 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,568 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,569 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,570 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,571 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,572 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,572 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,575 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,576 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,577 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,577 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,624 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,625 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,627 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,629 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,632 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,633 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,634 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,635 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,635 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,638 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,639 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,640 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,645 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,646 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,646 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,647 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,649 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:19:59,649 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:20:02,860 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Home team query=
+2025-08-09 00:20:02,861 INFO allowed team_ids: ['17']
+2025-08-09 00:20:02,864 INFO refresh_players subset size=10
+2025-08-09 00:20:04,134 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Away team query=
+2025-08-09 00:20:04,136 INFO allowed team_ids: ['14']
+2025-08-09 00:20:04,138 INFO refresh_players subset size=10
+2025-08-09 00:20:06,433 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Home team query=
+2025-08-09 00:20:06,435 INFO allowed team_ids: ['17']
+2025-08-09 00:20:06,437 INFO refresh_players subset size=10
+2025-08-09 00:20:08,623 INFO predict for athlete_id=3149391 game_id=401736307
+2025-08-09 00:20:08,714 ERROR Tk callback exception:
+Traceback (most recent call last):
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 345, in on_predict
+    yhat = predict_fixed(payload, row)[0]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\model.py", line 75, in predict_fixed
+    X = dmatrix(_rhs(payload["formula"]), df, return_type="dataframe")
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\highlevel.py", line 296, in dmatrix
+    (lhs, rhs) = _do_highlevel_design(
+                 ~~~~~~~~~~~~~~~~~~~~^
+        formula_like, data, eval_env, NA_action, return_type
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\highlevel.py", line 164, in _do_highlevel_design
+    design_infos = _try_incr_builders(
+        formula_like, data_iter_maker, eval_env, NA_action
+    )
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\highlevel.py", line 56, in _try_incr_builders
+    return design_matrix_builders(
+        [formula_like.lhs_termlist, formula_like.rhs_termlist],
+    ...<2 lines>...
+        NA_action,
+    )
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\build.py", line 775, in design_matrix_builders
+    term_to_subterm_infos = _make_subterm_infos(
+        termlist, num_column_counts, cat_levels_contrasts
+    )
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\build.py", line 680, in _make_subterm_infos
+    coded = code_contrast_matrix(
+        factor_coding[factor], levels, contrast, default=Treatment
+    )
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\contrasts.py", line 642, in code_contrast_matrix
+    return contrast.code_without_intercept(levels)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\patsy\contrasts.py", line 185, in code_without_intercept
+    eye = np.eye(len(levels) - 1)
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_twodim_base_impl.py", line 235, in eye
+    m = zeros((N, M), dtype=dtype, order=order, device=device)
+ValueError: negative dimensions are not allowed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ryanl\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\ryanl\projects\wnbaanalytics\gui.py", line 254, in <lambda>
+    w.bind("<Configure>", lambda e, n=n: log.debug(f"size {n}: {e.width}x{e.height}"))
+                                         ^^^^^^^^^
+AttributeError: 'function' object has no attribute 'debug'
+
+2025-08-09 00:27:52,507 INFO GUI starting up...
+2025-08-09 00:27:52,554 WARNING Could not backfill team names from future_matches: Reindexing only valid with uniquely valued Index objects
+2025-08-09 00:27:52,609 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-09 00:27:52,609 INFO allowed team_ids: ['3']
+2025-08-09 00:27:52,610 INFO refresh_players subset size=13
+2025-08-09 00:27:52,611 DEBUG size root: 77x19
+2025-08-09 00:27:52,612 DEBUG size root: 105x19
+2025-08-09 00:27:52,612 DEBUG size root: 78x19
+2025-08-09 00:27:52,612 DEBUG size pane_out: 1x150
+2025-08-09 00:27:52,612 DEBUG size root: 1x150
+2025-08-09 00:27:52,612 DEBUG size pane_players: 1x150
+2025-08-09 00:27:52,613 DEBUG size root: 1x150
+2025-08-09 00:27:52,613 DEBUG size root: 1x37
+2025-08-09 00:27:52,613 DEBUG size root: 1x87
+2025-08-09 00:27:52,613 DEBUG size root: 17x134
+2025-08-09 00:27:52,613 DEBUG size root: 17x134
+2025-08-09 00:27:52,658 DEBUG size root: 720x708
+2025-08-09 00:27:52,659 DEBUG size root: 720x37
+2025-08-09 00:27:52,660 DEBUG size root: 720x584
+2025-08-09 00:27:52,661 DEBUG size root: 720x87
+2025-08-09 00:27:52,662 DEBUG size root: 76x25
+2025-08-09 00:27:52,664 DEBUG size pane_out: 720x404
+2025-08-09 00:27:52,664 DEBUG size root: 720x404
+2025-08-09 00:27:52,666 DEBUG size pane_players: 720x180
+2025-08-09 00:27:52,666 DEBUG size root: 720x180
+2025-08-09 00:27:52,668 DEBUG size root: 593x21
+2025-08-09 00:27:52,670 DEBUG size root: 131x21
+2025-08-09 00:27:52,672 DEBUG size root: 593x21
+2025-08-09 00:27:52,676 DEBUG size root: 17x388
+2025-08-09 00:27:52,677 DEBUG size out_text: 687x388
+2025-08-09 00:27:52,678 DEBUG size root: 687x388
+2025-08-09 00:27:52,679 DEBUG size root: 17x164
+2025-08-09 00:27:52,680 DEBUG size listbox: 687x164
+2025-08-09 00:27:52,680 DEBUG size root: 687x164
+2025-08-09 00:27:55,716 INFO refresh_players; match=2025-08-08 – Las Vegas Aces vs Seattle Storm (H) teamfilter=Home team query=
+2025-08-09 00:27:55,718 INFO allowed team_ids: ['17']
+2025-08-09 00:27:55,721 INFO refresh_players subset size=10
+2025-08-09 00:27:56,745 DEBUG size root: 720x708
+2025-08-09 00:27:56,750 DEBUG size root: 720x708
+2025-08-09 00:27:56,759 DEBUG size root: 720x708
+2025-08-09 00:27:56,766 DEBUG size root: 720x708
+2025-08-09 00:27:56,780 DEBUG size root: 720x708
+2025-08-09 00:27:56,782 DEBUG size root: 720x708
+2025-08-09 00:27:56,786 DEBUG size root: 720x708
+2025-08-09 00:27:56,793 DEBUG size root: 720x708
+2025-08-09 00:27:56,800 DEBUG size root: 720x708
+2025-08-09 00:27:56,808 DEBUG size root: 720x708
+2025-08-09 00:27:56,815 DEBUG size root: 720x708
+2025-08-09 00:27:56,822 DEBUG size root: 720x708
+2025-08-09 00:27:56,829 DEBUG size root: 720x708
+2025-08-09 00:27:56,836 DEBUG size root: 720x708
+2025-08-09 00:27:56,844 DEBUG size root: 720x708
+2025-08-09 00:27:56,850 DEBUG size root: 720x708
+2025-08-09 00:27:56,858 DEBUG size root: 720x708
+2025-08-09 00:27:56,865 DEBUG size root: 720x708
+2025-08-09 00:27:56,872 DEBUG size root: 720x708
+2025-08-09 00:27:56,880 DEBUG size root: 720x708
+2025-08-09 00:27:56,887 DEBUG size root: 720x708
+2025-08-09 00:27:56,894 DEBUG size root: 720x708
+2025-08-09 00:27:56,901 DEBUG size root: 720x708
+2025-08-09 00:27:56,908 DEBUG size root: 720x708
+2025-08-09 00:27:56,915 DEBUG size root: 720x708
+2025-08-09 00:27:56,923 DEBUG size root: 720x708
+2025-08-09 00:28:00,531 INFO predict for athlete_id=4597509 game_id=401736307
+2025-08-09 00:28:05,197 INFO predict for athlete_id=3149391 game_id=401736307
+2025-08-09 00:28:13,955 DEBUG size root: 720x708
+2025-08-09 00:28:18,056 INFO predict for athlete_id=2987869 game_id=401736307
+2025-08-09 00:28:22,986 INFO predict for athlete_id=4433633 game_id=401736307
+2025-08-09 00:28:48,728 DEBUG size root: 720x708
+2025-08-09 00:29:17,449 DEBUG size root: 720x708
+2025-08-09 00:29:34,788 DEBUG size root: 720x708
+2025-08-09 00:29:37,395 INFO predict for athlete_id=3149391 game_id=401736307
+2025-08-09 00:29:40,164 DEBUG size root: 720x708
+2025-08-09 00:29:41,862 INFO predict for athlete_id=2529122 game_id=401736307
+2025-08-09 00:30:00,056 DEBUG size root: 720x708
+2025-08-09 00:40:17,202 INFO GUI starting up...
+2025-08-09 00:40:17,245 WARNING Could not backfill team names from future_matches: Reindexing only valid with uniquely valued Index objects
+2025-08-09 00:40:17,299 INFO refresh_players; match=2025-08-08 – Dallas Wings vs New York Liberty (H) teamfilter=Home team query=
+2025-08-09 00:40:17,300 INFO allowed team_ids: ['3']
+2025-08-09 00:40:17,301 INFO refresh_players subset size=13
+2025-08-09 00:40:17,304 DEBUG size root: 77x19
+2025-08-09 00:40:17,304 DEBUG size root: 105x19
+2025-08-09 00:40:17,304 DEBUG size root: 78x19
+2025-08-09 00:40:17,304 DEBUG size pane_out: 1x150
+2025-08-09 00:40:17,304 DEBUG size root: 1x150
+2025-08-09 00:40:17,305 DEBUG size pane_players: 1x150
+2025-08-09 00:40:17,305 DEBUG size root: 1x150
+2025-08-09 00:40:17,305 DEBUG size root: 1x37
+2025-08-09 00:40:17,305 DEBUG size root: 1x87
+2025-08-09 00:40:17,305 DEBUG size root: 17x134
+2025-08-09 00:40:17,305 DEBUG size root: 17x134
+2025-08-09 00:40:17,338 DEBUG size root: 720x708
+2025-08-09 00:40:17,339 DEBUG size root: 720x37
+2025-08-09 00:40:17,340 DEBUG size root: 720x584
+2025-08-09 00:40:17,341 DEBUG size root: 720x87
+2025-08-09 00:40:17,346 DEBUG size root: 76x25
+2025-08-09 00:40:17,348 DEBUG size pane_out: 720x404
+2025-08-09 00:40:17,348 DEBUG size root: 720x404
+2025-08-09 00:40:17,349 DEBUG size pane_players: 720x180
+2025-08-09 00:40:17,349 DEBUG size root: 720x180
+2025-08-09 00:40:17,351 DEBUG size root: 593x21
+2025-08-09 00:40:17,353 DEBUG size root: 131x21
+2025-08-09 00:40:17,354 DEBUG size root: 593x21
+2025-08-09 00:40:17,356 DEBUG size root: 17x388
+2025-08-09 00:40:17,359 DEBUG size out_text: 687x388
+2025-08-09 00:40:17,359 DEBUG size root: 687x388
+2025-08-09 00:40:17,360 DEBUG size root: 17x164
+2025-08-09 00:40:17,361 DEBUG size listbox: 687x164
+2025-08-09 00:40:17,361 DEBUG size root: 687x164
+2025-08-09 00:40:19,898 INFO refresh_players; match=2025-08-08 – Minnesota Lynx vs Washington Mystics (H) teamfilter=Home team query=
+2025-08-09 00:40:19,899 INFO allowed team_ids: ['8']
+2025-08-09 00:40:19,901 INFO refresh_players subset size=9
+2025-08-09 00:40:21,497 DEBUG size root: 720x708
+2025-08-09 00:40:21,501 DEBUG size root: 720x708
+2025-08-09 00:40:21,507 DEBUG size root: 720x708
+2025-08-09 00:40:21,515 DEBUG size root: 720x708
+2025-08-09 00:40:21,525 DEBUG size root: 720x708
+2025-08-09 00:40:21,529 DEBUG size root: 720x708
+2025-08-09 00:40:21,538 DEBUG size root: 720x708
+2025-08-09 00:40:21,544 DEBUG size root: 720x708
+2025-08-09 00:40:21,552 DEBUG size root: 720x708
+2025-08-09 00:40:21,559 DEBUG size root: 720x708
+2025-08-09 00:40:21,567 DEBUG size root: 720x708
+2025-08-09 00:40:21,573 DEBUG size root: 720x708
+2025-08-09 00:40:21,580 DEBUG size root: 720x708
+2025-08-09 00:40:21,588 DEBUG size root: 720x708
+2025-08-09 00:40:24,137 INFO predict for athlete_id=3913881 game_id=401736306
+2025-08-09 00:40:26,366 INFO predict for athlete_id=3917450 game_id=401736306
+2025-08-09 00:40:28,833 INFO predict for athlete_id=3056730 game_id=401736306
+2025-08-09 00:55:10,974 DEBUG size root: 720x708
